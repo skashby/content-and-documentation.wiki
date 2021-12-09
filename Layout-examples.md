@@ -17,3 +17,5 @@ Here is my documentation.
 5. Edith the page
 6. Insert the URL reference to the image
 
+"branches" are different versions of content
+
