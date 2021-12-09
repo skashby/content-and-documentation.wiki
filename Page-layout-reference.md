@@ -25,17 +25,17 @@ Here is my documentation.
 
 "branches" are different versions of content
 
-##email link
+## email link
 
 **syntax**
 [link text](mailto:email address)
 
-##Table of Contents
+## Table of Contents
 
 **syntax** 
 create links to the headings - separate spaces in the title with a dash (-)
 
-##Table of Contents
+## Table of Contents
 1. [My Topic Title](#My-Topic-Title)
 
 ## YouTube Video
@@ -49,5 +49,3 @@ Embed a YouTube video link with this code
 
 Where do you get thumbnail URL?
 https://img.youtube.com/vi/YOUTUBE-VIDEO-ID/hqdefault.jpg
-
-
