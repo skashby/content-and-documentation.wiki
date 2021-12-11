@@ -6,4 +6,4 @@
 # Resources
 [Page Layout Reference](https://github.com/skashby/technical-writing/wiki/Page-layout-reference)
 
-[General Style Guide](https://github.com/skashby/technical-writing/blob/main/General%20Style%20Guide(1).pdf)PDF
+[General Style Guide PDF](https://github.com/skashby/technical-writing/blob/main/General%20Style%20Guide(1).pdf)
