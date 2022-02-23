@@ -3,6 +3,9 @@ In the summer of 2021, we performed a campus-wide migration to the Kaltura video
 # Audience and use
 This documentation is in a more informal style for internal use
 
+# Platform
+Wordpress
+
 # Live website link
 This is a link to the current page.  As time goes on, some changes may occur to the page that were not created by myself.  Please reference the screenshots below.
 https://instructionaldesignthatworks.com/kaltura-video-platform-mediaspace/
