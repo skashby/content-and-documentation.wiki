@@ -5,6 +5,6 @@
 [MC Knowledge Base Article](https://github.com/skashby/technical-writing/wiki/MC-Freshservice-Knowledge-Base-Article)
 
 # Practice
-[Page Layout Reference](https://github.com/skashby/technical-writing/wiki/Page-layout-reference)
+[Markdown Reference](https://github.com/skashby/technical-writing/wiki/Markdown-reference)
 
 [General Style Guide PDF](https://github.com/skashby/technical-writing/blob/main/General%20Style%20Guide(1).pdf)
