@@ -1,8 +1,8 @@
 # [Home](https://github.com/skashby/technical-writing/wiki)
-# Writing Samples
+# Production
 
 
-# Created Resources
+# Practice
 [Page Layout Reference](https://github.com/skashby/technical-writing/wiki/Page-layout-reference)
 
 [General Style Guide PDF](https://github.com/skashby/technical-writing/blob/main/General%20Style%20Guide(1).pdf)
