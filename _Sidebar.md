@@ -4,6 +4,8 @@
 
 [MC Knowledge Base Article](https://github.com/skashby/technical-writing/wiki/MC-Freshservice-Knowledge-Base-Article)
 
+[3D Hand-Drawn Images](https://github.com/skashby/technical-writing/wiki/3D-Hand-drawn-Images)
+
 # Practice
 [Markdown Reference](https://github.com/skashby/technical-writing/wiki/Markdown-reference)
 
