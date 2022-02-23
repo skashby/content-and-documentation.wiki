@@ -1,7 +1,7 @@
 The helpdesk ticketing system was in place for years but 2021 saw a push to build out the Knowledge Base.  This article is about resolving an Access Denied error when using the Kaltura video hosting software in the Brightspace LMS.
 
 # Audience and use
-Structured template for articles.  Used for internal Technology Services documentation and general campus articles 
+Structured template for articles.  Used for internal Technology Services documentation and general campus article.
 
 # Platform
 Freshservice ITSM
