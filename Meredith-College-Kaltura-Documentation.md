@@ -11,5 +11,8 @@ https://instructionaldesignthatworks.com/kaltura-video-platform-mediaspace/
 Full web page
 https://github.com/skashby/technical-writing/blob/main/MC%20Kaltura%20documentation%20page.png
 
+Add a collaborator section
+https://github.com/skashby/technical-writing/blob/main/MC%20Kaltura%20documentation%20collaborator%20section.png
+
 
 
