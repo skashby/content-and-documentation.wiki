@@ -8,4 +8,8 @@ This is a link to the current page.  As time goes on, some changes may occur to 
 https://instructionaldesignthatworks.com/kaltura-video-platform-mediaspace/
 
 # Screenshots from February 2022
+Full web page
+https://github.com/skashby/technical-writing/blob/main/MC%20Kaltura%20documentation%20page.png
+
+
 
