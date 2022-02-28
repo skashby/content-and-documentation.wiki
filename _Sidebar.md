@@ -8,6 +8,8 @@
 
 [Workflow Chart](https://github.com/skashby/technical-writing/wiki/Workflow-Chart)
 
+[Screencast Tutorial](https://github.com/skashby/technical-writing/wiki/Screencast-Tutorial)
+
 # Practice
 [Markdown Reference](https://github.com/skashby/technical-writing/wiki/Markdown-reference)
 
