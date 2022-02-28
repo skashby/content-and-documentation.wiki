@@ -3,12 +3,13 @@ Recorded screencast tutorial detailing the use of a specific Quiz function in th
 # Audience and use
 Used for instructor guidance
 
-#Format
+# Format
 MP4
 
-#Video
+# Video
 
 <div align="left">
-   <a href="https://youtu.be/BP1ypz9Xw4w ">
+   <a href="https://youtu.be/BP1ypz9Xw4w">
+   <img src="https://img.youtube.com/vi/BP1ypz9Xw4w/hqdefault.jpg" style="100%;">
    </a>
 </div>
