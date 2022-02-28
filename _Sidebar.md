@@ -6,6 +6,8 @@
 
 [3D Hand-Drawn Images](https://github.com/skashby/technical-writing/wiki/3D-Hand-drawn-Images)
 
+[Workflow Chart](https://github.com/skashby/technical-writing/wiki/Workflow-Chart)
+
 # Practice
 [Markdown Reference](https://github.com/skashby/technical-writing/wiki/Markdown-reference)
 
