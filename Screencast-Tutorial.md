@@ -7,6 +7,7 @@ Used for instructor guidance
 MP4
 
 # Video
+Click the thumbnail below to view the video on YouTube.
 
 <div align="left">
    <a href="https://youtu.be/BP1ypz9Xw4w">
