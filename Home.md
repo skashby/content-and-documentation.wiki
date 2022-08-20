@@ -1,10 +1,10 @@
 This repository is a portfolio of sorts for my technical writing professional development.  A place for practical application and testing outside of work experience.
 
 ## Production 
-Technical writing samples for work or otherwise in use.
+Writing samples for work or otherwise in use.
 
 ## Practice 
-Technical writing samples for my own reference, use, and practice.  
+Writing samples for my own reference, use, and practice.  
 
 ## Courses & Training
 Courses and training specifically relating to technical writing
