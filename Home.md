@@ -10,8 +10,6 @@ Writing samples for my own reference, use, and practice.
 Courses and training specifically relating to technical writing
 
 - [x] Technical Writing: How to Write Software Documentation (Dec 2021)
-- [ ] Technical Writing: How to Write API Software Documentation 
-
-Courses by Jordan Stanchev on Udemy
+Course by Jordan Stanchev on Udemy
 
 
