@@ -1,4 +1,4 @@
-This repository is a portfolio of sorts for my technical writing professional development.  A place for practical application and testing outside of work experience.
+This is my repository for sample content creation, user assistance, training, and documentation. 
 
 ## Production 
 Writing samples for work or otherwise in use.
