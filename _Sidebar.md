@@ -4,7 +4,7 @@
 
 [MC Knowledge Base Article](https://github.com/skashby/technical-writing/wiki/MC-Freshservice-Knowledge-Base-Article)
 
-[3D Hand-Drawn Images - Kids STEM lesson](https://github.com/skashby/technical-writing/wiki/3D-Hand-drawn-Images)
+[3D Hand-Drawn Images - Kids STEM lesson](https://github.com/skashby/content-and-documentation/wiki/3D-Hand-Drawn-Images---Kids-STEM-Lesson)
 
 [Workflow Chart](https://github.com/skashby/technical-writing/wiki/Workflow-Chart)
 
