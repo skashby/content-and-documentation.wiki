@@ -1,5 +1,7 @@
 In the summer of 2021, we performed a campus-wide migration to the Kaltura video hosting platform.  I was the lead in software documentation creation and deployment as well as training for campus employees.
 
+I wrote all the documentation as well as designs and laid out the pages.
+
 # Audience and use
 This documentation is in a more informal style for internal use
 
