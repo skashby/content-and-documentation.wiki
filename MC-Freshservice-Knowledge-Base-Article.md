@@ -19,9 +19,9 @@ Brightspace has the option to add pronouns to your user profile.  These can be s
 ### Step 1: Login to Brightspace
 ### Step 2: Click "Account Settings" under the User Profile Menu
 Click your username in the top right corner to bring up the menu.
-## Step 3: Select the Option to Allow pronouns
+### Step 3: Select the Option to Allow pronouns
 At the top of the first screen is the pronoun section.  Select the checkbox to allow others to see the pronouns.
-## Step 4: Add Pronouns
+### Step 4: Add Pronouns
 Select the option to "Use different pronouns" and type your pronoun options.
 
 Pronouns are visible in the Classlist and on User Profile Cards.
