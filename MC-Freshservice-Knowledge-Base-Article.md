@@ -7,7 +7,17 @@ Structured template for articles.  Used for internal Technology Services documen
 Freshservice ITSM
 
 # Live website link
-No link is available.  The knowledge base is currently only for campus members.  
+No link is available.  The knowledge base is currently only for campus members.
+
+#Full Article Text  
+
+##Add Brightspace Profile Pronouns
+**Audience: Faculty/Students**
+
+Brightspace has the option to add pronouns to your user profile.  These can be seen by the instructor and other students.  This article details how to add these to your profile.
+
+###Step 1: Login to Brightspace
+###Step 2: Click "Account Settings" under the User Profile Menu
 
 # Screenshot from January 2023
 Although the knowledge base is for internal campus use, this screenshot has no sensitive or private information.
