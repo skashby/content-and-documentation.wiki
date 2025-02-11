@@ -29,6 +29,6 @@ Pronouns are visible in the Classlist and on User Profile Cards.
 **Conclusion:** You should now be able to add pronouns to your Brightspace user profile.
 
 # Screenshot from January 2023
-Although the knowledge base is for internal campus use, this screenshot has no sensitive or private information.
+Although the knowledge base is for internal use, this screenshot has no sensitive or private information.
 
 ![Knowledge Base Article - Adding Brightspace Profile Pronouns](https://github.com/skashby/content-and-documentation/blob/603a9236832dbfd2d2c94f60b25f69e7053abd27/KB%20article%20-%20Add%20Brightspace%20Profile%20Pronouns.jpg)
