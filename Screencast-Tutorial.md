@@ -1,7 +1,7 @@
-Recorded screencast tutorial detailing the use of a specific Quiz function in the Brightspace LMS.
+Recorded screencast tutorial detailing a specific Quiz function in the Brightspace LMS.
 
 # Audience and use
-Used for instructor guidance
+Intermediate users.  Used by instructors on the internal LMS.
 
 # Format
 MP4
