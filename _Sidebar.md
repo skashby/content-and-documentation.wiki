@@ -1,5 +1,7 @@
 # [Home](https://github.com/skashby/technical-writing/wiki)
 # Production
+[Current State Assessment Sample](https://github.com/skashby/content-and-documentation/wiki/Current-State-Assessment-Report)
+
 [MC Kaltura VMS Documentation](https://github.com/skashby/technical-writing/wiki/MC-Kaltura-Documentation)
 
 [MC Knowledge Base Article](https://github.com/skashby/technical-writing/wiki/MC-Freshservice-Knowledge-Base-Article)
