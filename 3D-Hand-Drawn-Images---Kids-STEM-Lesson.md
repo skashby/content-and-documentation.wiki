@@ -4,7 +4,7 @@ This article was turning a complex process of drawing 3D images into something e
 For parents and children.  Informal style.
 
 # Platform
-Wordpress
+Scribus
 
 
 # Screenshot from February 2022
