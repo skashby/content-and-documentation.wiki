@@ -7,7 +7,7 @@ Structured template for articles.  Used for internal Technology Services documen
 Freshservice ITSM
 
 # Live website link
-No link is available.  The knowledge base is currently only for campus members.
+No link is available.  The knowledge base is currently only for internal users.
 
 # Full Article Text  
 
