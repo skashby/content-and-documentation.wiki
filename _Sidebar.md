@@ -13,6 +13,6 @@
 [Screencast Tech Tutorial](https://github.com/skashby/technical-writing/wiki/Screencast-Tutorial)
 
 # Practice
-[Markdown Reference](https://github.com/skashby/technical-writing/wiki/Markdown-reference)
-
 [General Style Guide PDF](https://github.com/skashby/technical-writing/blob/main/General%20Style%20Guide(1).pdf)
+
+[Markdown Reference](https://github.com/skashby/technical-writing/wiki/Markdown-reference)
