@@ -1,4 +1,4 @@
-A Current State Assessment uses structured and unstructured data to assess the current state of knowledge within an organization.  This is a 4-page preview of a full assessment performed by me.  
+A Current State Assessment uses structured and unstructured data to assess the current state of knowledge within an organization.  This is a 4-page preview of a full assessment report. 
 
 The organization's information has been redacted for privacy.  The pages highlight a piece of the Knowledge Benchmark analysis, SWOT, and Starting Points for Transformation for the organization.
 
