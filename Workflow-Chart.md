@@ -1,7 +1,7 @@
 Workflow chart detailing the overall steps to collect videos on the Brightspace LMS using the integrated Kaltura video Media Gallery.
 
 # Audience and use
-Used for instructor guidance
+Beginner users of the video software.  Used by instructors on the internal LMS.
 
 # Format
 Image
